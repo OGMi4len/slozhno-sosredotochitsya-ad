@@ -262,3 +262,13 @@
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
+
+@media (768px <= width < 1024px) {
+  .section_split {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+  }
+
+  .section_split > .section__cards {
+    grid-column: 2;
+  }
+}
