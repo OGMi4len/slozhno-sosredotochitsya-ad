@@ -5,10 +5,21 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Сложно сосредоточиться</title>
+    <meta name="color-scheme" content="dark light" />
+    <link rel="icon" href="./images/favicon.ico" sizes="any" />
+    <link rel="icon" href="./images/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./images/mobile-icon.png" />
+    <link rel="stylesheet" href="./fonts/fonts.css" />
+    <link rel="stylesheet" href="./styles/variables.css" />
+    <link rel="stylesheet" href="./styles/globals.css" />
+    <link rel="stylesheet" href="./styles/style.css" />
+    <link rel="stylesheet" href="./styles/dark.css" />
+    <link rel="stylesheet" href="./styles/light.css" />
     <script src="./scripts/script.js"></script>
   </head>
   <body class="page">
     <header class="header decorated-zone">
+      <span class="header__rec" aria-hidden="true">REC</span>
       <nav class="header__theme-menu">
         <ul class="header__theme-menu-list">
           <li class="header__theme-menu-item">
@@ -35,6 +46,79 @@
           </li>
         </ul>
       </nav>
+      <h1 class="page-title header__title">no focus</h1>
+      <p class="title-decor header__description">Что делать, когда не можешь делать ничего<br />Или почему нам так сложно сконцентрироваться, особенно когда очень надо</p>
     </header>
+    <main class="content">
+      <section class="section section_split">
+        <h2 class="section__title">Почему сосредоточиться так сложно</h2>
+        <div class="section__cards">
+          <article class="card">
+            <h3 class="title-decor">Многозадачность</h3>
+            <p>Особенно сложно сосредоточиться, когда задач много и все они — важные. Где же легендарная многозадачность, когда она так нужна вам (и всем нанимающим менеджерам этого мира)? А дело в том, что её просто не существует. Исследователи <a href="https://dana.org/article/multicosts-of-multitasking/">выяснили</a>, что мозгу тяжело концентрироваться даже на двух делах одновременно. А быстрее выполнить несколько действий можно, только если решать их последовательно.</p>
+          </article>
+          <article class="card">
+            <h3 class="title-decor">Дофамин</h3>
+            <p>С гормонами стресса всё понятно, но дальше — ещё интереснее. В нашей невозможности сосредоточиться замешана и полная противоположность стрессу — дофамин. Если мы часто переключаемся между задачами, то даём мозгу удовольствие от каждой небольшой перемены. А чтобы вернуться к скучному делу, приходится приложить усилие.</p>
+          </article>
+        </div>
+      </section>
+      <section class="section section_wide">
+        <h2 class="section__title">Что снижает концентрацию внимания?</h2>
+        <div class="section__cards">
+          <article class="card">
+            <h3 class="title-decor">Многозадачность</h3>
+            <p>Как концентрация может снижаться из-за… концентрации? Любая стрессовая ситуация, и резко меняющийся мир в целом, заставляет наш мозг постоянно «сканировать» окружение. Например, читать новости вместо работы. Но одно дело — следить за окружающим миром, и другое — пытаться быстро выполнять несколько задач одновременно.</p>
+          </article>
+          <article class="card">
+            <h3 class="title-decor">Еда</h3>
+            <p>«Быстрые углеводы» — сахар, белый хлеб, сладости — моментально доставляют в мозг энергию и помогают ему лучше работать. Но уходит эта энергия так же быстро, как и приходит. А мы в результате попадаем на «углеводные качели».</p>
+          </article>
+          <article class="card">
+            <h3 class="title-decor">Гаджеты</h3>
+            <p>Да-да, это та самая ситуация, когда на экране ноутбука — код, в наушниках — подкаст, а на компьютере фоном ещё и видео с забавными утятами. В результате мозг пытается переключаться между источниками информации, а сосредоточиться так и не получается.</p>
+          </article>
+        </div>
+      </section>
+      <section class="section section_split">
+        <h2 class="section__title">Как концентрироваться лучше, чем золотая рыбка (то есть дольше трёх секунд)</h2>
+        <div class="section__cards">
+          <h3 class="title-decor">5 простых (на самом деле не очень) советов</h3>
+          <article class="card">
+            <h4 class="title-decor card__subtitle">Представьте небо и облака</h4>
+            <p>Или листья в ручье. Тут дело в лёгкой медитации, которая помогает успокоиться. Ведь часто именно тревожные мысли о сложных задачах мешают эти задачи делать.</p>
+          </article>
+          <article class="card">
+            <h4 class="title-decor card__subtitle">Включите музыку</h4>
+            <p>Но не любую, и не любимую. Любимая может быть связана с сильными эмоциями, которые тоже очень сильно отвлекают. Попробуйте спокойную фоновую музыку без слов.</p>
+          </article>
+          <article class="card">
+            <h4 class="title-decor card__subtitle">Прогуляйтесь</h4>
+            <p>Или даже пробегитесь. Лучше найти парк или лес: один эксперимент <a href="https://www.sciencedirect.com/science/article/abs/pii/S0272494415000328">показал</a>, что созерцание природы повышает концентрацию. Свежий воздух и движение тоже помогают переключиться.</p>
+          </article>
+          <article class="card">
+            <h4 class="title-decor card__subtitle">Хорошо ешьте</h4>
+            <p>Мы — не ваша бабушка, но это правда важно. Выбирайте продукты, которые дают энергию надолго, и не забывайте пить воду.</p>
+          </article>
+          <article class="card">
+            <h4 class="title-decor card__subtitle">Читайте</h4>
+            <p>Настоящие бумажные книги. Чтение требует внимания и постепенно тренирует способность концентрироваться на одном занятии.</p>
+          </article>
+        </div>
+      </section>
+      <section class="gallery">
+        <h2 class="title-decor">А можно в картинках?</h2>
+        <ul class="gallery__list">
+          <li class="gallery__sunset"><img src="./images/sunset.png" alt="Закат над морем и горными вершинами" loading="lazy" /></li>
+          <li class="gallery__ice-cream"><img src="./images/ice-cream.png" alt="Рожки с мороженым" loading="lazy" /></li>
+          <li class="gallery__tape"><img src="./images/tape.png" alt="Аудиокассета" loading="lazy" /></li>
+          <li class="gallery__books"><img src="./images/books.png" alt="Стопка книг и чашка" loading="lazy" /></li>
+          <li class="gallery__street"><img src="./images/street.png" alt="Иллюстрация городской улицы" loading="lazy" /></li>
+        </ul>
+      </section>
+    </main>
+    <footer class="footer decorated-zone">
+      <h2 class="page-title footer__title">focus</h2>
+    </footer>
   </body>
 </html>
